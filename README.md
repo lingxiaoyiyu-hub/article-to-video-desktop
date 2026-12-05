@@ -148,7 +148,7 @@ A：零创是 Windows 桌面商业软件，使用需授权卡密；授权方式�
 
 - GitHub 发布页：<https://github.com/lingxiaoyiyu-hub/LingCraft-Release/releases>
 
-- 当前版本：v6.1.1（2026-12-03）
+- 当前版本：v6.1.2（2026-12-05）
 
 - 授权渠道：官网 xcbot.cyou
 
